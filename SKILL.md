@@ -19,6 +19,7 @@ metadata:
 - After upgrading or switching a model: skills tuned for the old model may be dead weight or actively harmful for the new one (Randal Olson, "The Superpowers plugin is probably making your AI coding agent worse", 2026-12-12: process skills slowed and worsened frontier models).
 - Before building new process skills: check whether the model already does the thing cold.
 - Whenever someone proposes making a skill always-on: measure the token premium first.
+- Test the target the user names, not a stand-in: if they ask whether Superpowers (or any named plugin/skill set) is worth keeping, run THAT block through the lanes. A proxy result does not answer their question.
 
 ## Core method
 
